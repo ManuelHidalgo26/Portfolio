@@ -1,12 +1,15 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { usePathname } from "next/navigation";
 import { MessageCircle } from "lucide-react";
 import { whatsappLink } from "@/lib/negocios";
 
-/** Botón flotante de WhatsApp, visible en todo el sitio. */
+/** Botón flotante de WhatsApp, visible en todo el sitio salvo en las demos (tienen su propia barra). */
 export default function WhatsAppButton() {
   const t = useTranslations("whatsapp");
+  const pathname = usePathname();
+  if (pathname?.includes("/demos/")) return null;
   return (
     <a
       href={whatsappLink(t("text"))}

@@ -251,6 +251,12 @@
     "finalText": "Message me on WhatsApp, tell me what your business does and I'll show you how it would look the same day."
   },
   "demo": {
+    "toastLabel": "On your website, this button…",
+    "actionWa": "Opens your WhatsApp with the message ready: «{text}». The customer just taps Send.",
+    "actionCall": "Calls your phone in one tap, no need to copy the number.",
+    "actionMap": "Opens Google Maps with directions to your shop.",
+    "galleryNote": "Sample images: your website shows photos of your shop and your work.",
+    "sellTitleFor": "Do you like how the website for {name} looks?",
     "bannerFor": "This is how the website for {name} could look. Texts and prices are samples.",
     "waTextFor": "Hi Manuel! I saw the sample website for {name} and I am interested. What are the next steps?",
     "back": "Back to examples",
