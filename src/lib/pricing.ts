@@ -63,7 +63,7 @@ export const baseTypes: BaseType[] = [
       es: "Una sola página para presentar un producto, servicio o evento.",
       en: "A single page to present a product, service or event.",
     },
-    price: { local: 250, exterior: 550 },
+    price: { local: 180, exterior: 500 },
   },
   {
     id: "multipagina",
@@ -72,7 +72,7 @@ export const baseTypes: BaseType[] = [
       es: "Sitio institucional de hasta 5 secciones (inicio, servicios, nosotros, contacto…).",
       en: "Institutional site with up to 5 sections (home, services, about, contact…).",
     },
-    price: { local: 500, exterior: 1100 },
+    price: { local: 350, exterior: 950 },
   },
   {
     id: "ecommerce",
@@ -81,7 +81,7 @@ export const baseTypes: BaseType[] = [
       es: "Tienda online con catálogo de productos y carrito de compras.",
       en: "Online store with product catalog and shopping cart.",
     },
-    price: { local: 1500, exterior: 3500 },
+    price: { local: 700, exterior: 2800 },
   },
   {
     id: "webapp",
@@ -90,7 +90,7 @@ export const baseTypes: BaseType[] = [
       es: "Aplicación a medida con login y estructura para tu lógica de negocio.",
       en: "Custom application with login and a structure for your business logic.",
     },
-    price: { local: 2500, exterior: 6000 },
+    price: { local: 1800, exterior: 5000 },
   },
 ];
 
@@ -102,7 +102,7 @@ export const addOns: AddOn[] = [
       es: "Diseño único hecho a medida, sin templates.",
       en: "A unique, tailor-made design, no templates.",
     },
-    price: { local: 200, exterior: 400 },
+    price: { local: 120, exterior: 350 },
   },
   {
     id: "pagina-extra",
@@ -111,7 +111,7 @@ export const addOns: AddOn[] = [
       es: "Sumá páginas o secciones adicionales a tu sitio.",
       en: "Add extra pages or sections to your site.",
     },
-    price: { local: 80, exterior: 160 },
+    price: { local: 50, exterior: 140 },
     quantifiable: true,
   },
   {
@@ -121,7 +121,7 @@ export const addOns: AddOn[] = [
       es: "Formulario que te envía los mensajes por email.",
       en: "A form that sends you messages by email.",
     },
-    price: { local: 50, exterior: 100 },
+    price: { local: 30, exterior: 90 },
   },
   {
     id: "whatsapp",
@@ -130,7 +130,7 @@ export const addOns: AddOn[] = [
       es: "Botón flotante o checkout directo a WhatsApp.",
       en: "Floating button or direct checkout to WhatsApp.",
     },
-    price: { local: 40, exterior: 80 },
+    price: { local: 20, exterior: 60 },
   },
   {
     id: "blog",
@@ -139,7 +139,7 @@ export const addOns: AddOn[] = [
       es: "Sección de blog o novedades autoadministrable.",
       en: "Self-manageable blog or news section.",
     },
-    price: { local: 250, exterior: 500 },
+    price: { local: 150, exterior: 420 },
   },
   {
     id: "seo",
@@ -148,7 +148,7 @@ export const addOns: AddOn[] = [
       es: "Metadata, sitemap y buenas prácticas para posicionar en Google.",
       en: "Metadata, sitemap and best practices to rank on Google.",
     },
-    price: { local: 120, exterior: 250 },
+    price: { local: 80, exterior: 220 },
   },
   {
     id: "multidioma",
@@ -157,7 +157,7 @@ export const addOns: AddOn[] = [
       es: "Tu sitio disponible en dos o más idiomas.",
       en: "Your site available in two or more languages.",
     },
-    price: { local: 180, exterior: 380 },
+    price: { local: 120, exterior: 320 },
   },
   {
     id: "admin",
@@ -166,7 +166,7 @@ export const addOns: AddOn[] = [
       es: "Cargá y editá el contenido vos mismo, sin tocar código.",
       en: "Add and edit content yourself, without touching code.",
     },
-    price: { local: 400, exterior: 850 },
+    price: { local: 250, exterior: 700 },
   },
   {
     id: "pagos",
@@ -175,7 +175,7 @@ export const addOns: AddOn[] = [
       es: "Cobrá online con MercadoPago o Stripe.",
       en: "Accept online payments with MercadoPago or Stripe.",
     },
-    price: { local: 250, exterior: 500 },
+    price: { local: 150, exterior: 420 },
   },
   {
     id: "auth",
@@ -184,7 +184,7 @@ export const addOns: AddOn[] = [
       es: "Registro e inicio de sesión con roles de usuario.",
       en: "Sign-up and login with user roles.",
     },
-    price: { local: 300, exterior: 650 },
+    price: { local: 200, exterior: 550 },
   },
   {
     id: "dashboard",
@@ -193,7 +193,7 @@ export const addOns: AddOn[] = [
       es: "Panel con datos y estadísticas de tu negocio.",
       en: "A panel with data and statistics for your business.",
     },
-    price: { local: 400, exterior: 850 },
+    price: { local: 250, exterior: 700 },
   },
   {
     id: "animaciones",
@@ -202,7 +202,7 @@ export const addOns: AddOn[] = [
       es: "Microinteracciones y transiciones para destacar.",
       en: "Microinteractions and transitions to stand out.",
     },
-    price: { local: 120, exterior: 250 },
+    price: { local: 80, exterior: 220 },
   },
   {
     id: "backend",
@@ -211,7 +211,7 @@ export const addOns: AddOn[] = [
       es: "API y base de datos a medida para tu lógica de negocio.",
       en: "Custom API and database for your business logic.",
     },
-    price: { local: 400, exterior: 850 },
+    price: { local: 280, exterior: 700 },
   },
   {
     id: "api",
@@ -220,7 +220,7 @@ export const addOns: AddOn[] = [
       es: "Conectá servicios externos o automatizá procesos.",
       en: "Connect external services or automate processes.",
     },
-    price: { local: 350, exterior: 750 },
+    price: { local: 220, exterior: 620 },
   },
 ];
 
@@ -241,7 +241,7 @@ export const maintenancePlans: MaintenancePlan[] = [
       es: "Hosting, backups y actualizaciones menores.",
       en: "Hosting, backups and minor updates.",
     },
-    price: { local: 30, exterior: 60 },
+    price: { local: 15, exterior: 50 },
   },
   {
     id: "plus",
@@ -250,7 +250,7 @@ export const maintenancePlans: MaintenancePlan[] = [
       es: "Cambios mensuales y soporte prioritario.",
       en: "Monthly changes and priority support.",
     },
-    price: { local: 70, exterior: 150 },
+    price: { local: 35, exterior: 120 },
   },
 ];
 
