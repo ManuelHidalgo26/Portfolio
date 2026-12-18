@@ -10,6 +10,7 @@ import { alternatesFor } from "@/i18n/metadata";
 import "../globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import WhatsAppButton from "@/components/WhatsAppButton";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -72,6 +73,7 @@ export default async function LocaleLayout({ children, params }: Props) {
           <Navbar />
           {children}
           <Footer />
+          <WhatsAppButton />
         </NextIntlClientProvider>
         <Analytics />
         <GoogleAnalytics gaId="G-MXZ4T4SS90" />

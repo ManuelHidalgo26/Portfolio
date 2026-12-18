@@ -2,6 +2,7 @@
   "nav": {
     "inicio": "Inicio",
     "proyectos": "Proyectos",
+    "negocios": "Webs para negocios",
     "cotizador": "Cotizador",
     "sobreMi": "Sobre mí",
     "contacto": "Contacto",
@@ -200,6 +201,72 @@
     "cotizadorTitle": "Cotizador de páginas web — Manuel Hidalgo",
     "cotizadorDescription": "Armá tu sitio web y mirá el precio en tiempo real. Elegí el tipo de sitio, sumá los agregados que necesites y pedí tu presupuesto por WhatsApp.",
     "caseStudySuffix": "Caso de estudio",
-    "notFound": "Proyecto no encontrado — Manuel Hidalgo"
+    "notFound": "Proyecto no encontrado — Manuel Hidalgo",
+    "negociosTitle": "Páginas web para negocios y comercios — Manuel Hidalgo",
+    "negociosDescription": "Webs simples y rápidas para comercios: botón de WhatsApp, servicios, horarios y reseñas de Google. Desde USD 120, listas en 72 horas. Mirá ejemplos por rubro."
+  },
+  "businessTeaser": {
+    "eyebrow": "Para comercios",
+    "title": "Tu negocio con su propia web en 72 horas",
+    "subtitle": "Webs simples para barberías, veterinarias, talleres, cerrajerías y más: con botón de WhatsApp, tus servicios y tus reseñas de Google. Mirá cómo quedaría la tuya.",
+    "cta": "Ver planes y precios",
+    "demoCta": "Ver ejemplo"
+  },
+  "negocios": {
+    "eyebrow": "Webs para negocios",
+    "title": "Que te encuentren en Google y te escriban por WhatsApp",
+    "subtitle": "Armo la web de tu comercio en 72 horas: tus servicios, tus horarios, tus reseñas y un botón para que te escriban directo. Pagás la mitad al empezar y la otra mitad cuando la ves terminada.",
+    "ctaWhatsapp": "Quiero mi web",
+    "ctaDemos": "Ver ejemplos",
+    "waText": "Hola Manuel! Vi tu página y quiero una web para mi negocio.",
+    "waPlan": "Hola Manuel! Me interesa el plan {plan} para mi negocio.",
+    "facts": [
+      { "n": "72 h", "label": "y tu web está online" },
+      { "n": "USD 120", "label": "precio de entrada, pago único" },
+      { "n": "50/50", "label": "mitad al empezar, mitad al final" }
+    ],
+    "demosEyebrow": "Ejemplos",
+    "demosTitle": "Mirá cómo quedaría la tuya",
+    "demosSubtitle": "Cada ejemplo es una web completa. Tocá tu rubro: la tuya se arma igual, con tu nombre, tus fotos y tus datos reales.",
+    "demoCta": "Abrir ejemplo",
+    "plansEyebrow": "Planes",
+    "plansTitle": "Precios claros, sin letra chica",
+    "plansSubtitle": "Pago único por la web. El mantenimiento es opcional. Precios en dólares; el equivalente en pesos es aproximado y se calcula al cambio del día.",
+    "popular": "El más elegido",
+    "perMonth": "/mes",
+    "planCta": "Lo quiero",
+    "planCtaMonthly": "Sumarlo",
+    "customNote": "¿Necesitás una tienda online, turnos o algo a medida?",
+    "customLink": "Armalo en el cotizador",
+    "processEyebrow": "Cómo trabajo",
+    "processTitle": "De cero a online en 4 pasos",
+    "proofEyebrow": "Cliente real",
+    "proofTitle": "HyenaFuel: de vender por redes a tener tienda propia",
+    "proofText": "Diseñé y desarrollé la tienda online de esta marca de suplementos, con catálogo, pagos con Mercado Pago y panel para cargar productos. Está online y vendiendo.",
+    "proofCase": "Ver el caso",
+    "proofLive": "Visitar hyenafuel.com",
+    "faqEyebrow": "Preguntas",
+    "faqTitle": "Lo que todos preguntan",
+    "finalTitle": "¿Arrancamos con la tuya?",
+    "finalText": "Escribime por WhatsApp, contame qué hace tu negocio y en el día te paso cómo quedaría."
+  },
+  "demo": {
+    "back": "Volver a los ejemplos",
+    "banner": "Ejemplo de web para {rubro}. Los datos son de muestra.",
+    "orderShort": "Quiero una así",
+    "order": "Quiero una web así",
+    "seePlans": "Ver planes y precios",
+    "waText": "Hola Manuel! Vi el ejemplo de web para {rubro} y quiero una para mi negocio.",
+    "samplePrices": "Precios de ejemplo. En tu web van los tuyos, y los cambiás cuando quieras.",
+    "reviewsNote": "En tu web se muestran tus reseñas reales de Google.",
+    "sellTitle": "¿Tenés un negocio de {rubro}?",
+    "sellText": "Te armo una web como esta con tu nombre, tus fotos y tus precios. Lista en 72 horas, desde USD 120.",
+    "metaTitle": "Ejemplo de página web para {rubro}",
+    "metaDescription": "Así quedaría la web de tu negocio de {rubro}: servicios, precios, horarios, reseñas y botón de WhatsApp.",
+    "notFound": "Ejemplo no encontrado — Manuel Hidalgo"
+  },
+  "whatsapp": {
+    "label": "Escribime por WhatsApp",
+    "text": "Hola Manuel! Vi tu portfolio y quiero consultarte por una web."
   }
 }

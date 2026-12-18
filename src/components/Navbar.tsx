@@ -9,6 +9,7 @@ import LanguageSwitcher from "./LanguageSwitcher";
 const links = [
   { key: "inicio", href: "/" },
   { key: "proyectos", href: "/#projects" },
+  { key: "negocios", href: "/negocios" },
   { key: "cotizador", href: "/cotizador" },
   { key: "sobreMi", href: "/about" },
   { key: "contacto", href: "/contact" },

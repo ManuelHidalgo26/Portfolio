@@ -2,6 +2,7 @@
   "nav": {
     "inicio": "Home",
     "proyectos": "Projects",
+    "negocios": "Websites for businesses",
     "cotizador": "Get a quote",
     "sobreMi": "About",
     "contacto": "Contact",
@@ -200,6 +201,72 @@
     "cotizadorTitle": "Website price calculator — Manuel Hidalgo",
     "cotizadorDescription": "Build your website and see the price in real time. Choose your site type, add the extras you need and request your quote via WhatsApp.",
     "caseStudySuffix": "Case study",
-    "notFound": "Project not found — Manuel Hidalgo"
+    "notFound": "Project not found — Manuel Hidalgo",
+    "negociosTitle": "Websites for local businesses — Manuel Hidalgo",
+    "negociosDescription": "Simple, fast websites for local businesses: WhatsApp button, services, opening hours and Google reviews. From USD 120, ready in 72 hours. See examples by industry."
+  },
+  "businessTeaser": {
+    "eyebrow": "For local businesses",
+    "title": "Your business with its own website in 72 hours",
+    "subtitle": "Simple websites for barbershops, vet clinics, repair shops, locksmiths and more: with a WhatsApp button, your services and your Google reviews. See what yours would look like.",
+    "cta": "See plans and pricing",
+    "demoCta": "View example"
+  },
+  "negocios": {
+    "eyebrow": "Websites for businesses",
+    "title": "Get found on Google and get messages on WhatsApp",
+    "subtitle": "I build your shop's website in 72 hours: your services, your hours, your reviews and a button so customers can message you directly. Pay half to start and the other half when you see it finished.",
+    "ctaWhatsapp": "I want my website",
+    "ctaDemos": "See examples",
+    "waText": "Hi Manuel! I saw your page and I want a website for my business.",
+    "waPlan": "Hi Manuel! I'm interested in the {plan} plan for my business.",
+    "facts": [
+      { "n": "72 h", "label": "and your site is live" },
+      { "n": "USD 120", "label": "entry price, one-time payment" },
+      { "n": "50/50", "label": "half to start, half at the end" }
+    ],
+    "demosEyebrow": "Examples",
+    "demosTitle": "See what yours would look like",
+    "demosSubtitle": "Each example is a complete website (in Spanish, for Argentine businesses). Yours is built the same way, with your name, photos and real details.",
+    "demoCta": "Open example",
+    "plansEyebrow": "Plans",
+    "plansTitle": "Clear pricing, no fine print",
+    "plansSubtitle": "One-time payment for the website. Maintenance is optional. Prices in USD; the peso amount is approximate and uses the day's exchange rate.",
+    "popular": "Most popular",
+    "perMonth": "/mo",
+    "planCta": "I want it",
+    "planCtaMonthly": "Add it",
+    "customNote": "Need an online store, bookings or something custom?",
+    "customLink": "Build it in the quote builder",
+    "processEyebrow": "How I work",
+    "processTitle": "From zero to live in 4 steps",
+    "proofEyebrow": "Real client",
+    "proofTitle": "HyenaFuel: from selling on social media to its own store",
+    "proofText": "I designed and built the online store for this supplements brand, with a catalog, Mercado Pago payments and a panel to manage products. It's live and selling.",
+    "proofCase": "Read the case study",
+    "proofLive": "Visit hyenafuel.com",
+    "faqEyebrow": "Questions",
+    "faqTitle": "What everyone asks",
+    "finalTitle": "Shall we start yours?",
+    "finalText": "Message me on WhatsApp, tell me what your business does and I'll show you how it would look the same day."
+  },
+  "demo": {
+    "back": "Back to examples",
+    "banner": "Example website for a {rubro}. Sample data only.",
+    "orderShort": "I want one like this",
+    "order": "I want a website like this",
+    "seePlans": "See plans and pricing",
+    "waText": "Hi Manuel! I saw the example website for a {rubro} and I want one for my business.",
+    "samplePrices": "Sample prices. Your website shows yours, and you can change them anytime.",
+    "reviewsNote": "Your website shows your real Google reviews.",
+    "sellTitle": "Do you run a {rubro}?",
+    "sellText": "I'll build you a website like this with your name, photos and prices. Ready in 72 hours, from USD 120.",
+    "metaTitle": "Example website for a {rubro}",
+    "metaDescription": "This is how your {rubro} website could look: services, prices, hours, reviews and a WhatsApp button.",
+    "notFound": "Example not found — Manuel Hidalgo"
+  },
+  "whatsapp": {
+    "label": "Message me on WhatsApp",
+    "text": "Hi Manuel! I saw your portfolio and I'd like to ask about a website."
   }
 }
