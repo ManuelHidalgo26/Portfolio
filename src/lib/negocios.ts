@@ -23,7 +23,7 @@ export const plans: Plan[] = [
   {
     id: "express",
     name: { es: "Express", en: "Express" },
-    price: 120,
+    price: 90,
     pitch: {
       es: "Para estar en Google y recibir consultas por WhatsApp ya.",
       en: "To show up on Google and get WhatsApp enquiries right away.",
@@ -39,7 +39,7 @@ export const plans: Plan[] = [
   {
     id: "negocio",
     name: { es: "Negocio", en: "Business" },
-    price: 220,
+    price: 160,
     highlight: true,
     pitch: {
       es: "La web completa de tu comercio, con tu propio dominio.",
@@ -56,7 +56,7 @@ export const plans: Plan[] = [
   {
     id: "mantenimiento",
     name: { es: "Mantenimiento", en: "Maintenance" },
-    price: 15,
+    price: 10,
     monthly: true,
     pitch: {
       es: "Te olvidás de la web: yo la mantengo al día.",

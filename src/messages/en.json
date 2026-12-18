@@ -203,7 +203,7 @@
     "caseStudySuffix": "Case study",
     "notFound": "Project not found — Manuel Hidalgo",
     "negociosTitle": "Websites for local businesses — Manuel Hidalgo",
-    "negociosDescription": "Simple, fast websites for local businesses: WhatsApp button, services, opening hours and Google reviews. From USD 120, ready in 72 hours. See examples by industry."
+    "negociosDescription": "Simple, fast websites for local businesses: WhatsApp button, services, opening hours and Google reviews. From USD 90, ready in 72 hours. See examples by industry."
   },
   "businessTeaser": {
     "eyebrow": "For local businesses",
@@ -222,7 +222,7 @@
     "waPlan": "Hi Manuel! I'm interested in the {plan} plan for my business.",
     "facts": [
       { "n": "72 h", "label": "and your site is live" },
-      { "n": "USD 120", "label": "entry price, one-time payment" },
+      { "n": "USD 90", "label": "entry price, one-time payment" },
       { "n": "50/50", "label": "half to start, half at the end" }
     ],
     "demosEyebrow": "Examples",
@@ -268,7 +268,7 @@
     "samplePrices": "Sample prices. Your website shows yours, and you can change them anytime.",
     "reviewsNote": "Your website shows your real Google reviews.",
     "sellTitle": "Do you run a {rubro}?",
-    "sellText": "I'll build you a website like this with your name, photos and prices. Ready in 72 hours, from USD 120.",
+    "sellText": "I'll build you a website like this with your name, photos and prices. Ready in 72 hours, from USD 90.",
     "metaTitle": "Example website for a {rubro}",
     "metaDescription": "This is how your {rubro} website could look: services, prices, hours, reviews and a WhatsApp button.",
     "notFound": "Example not found — Manuel Hidalgo"

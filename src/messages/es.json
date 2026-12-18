@@ -203,7 +203,7 @@
     "caseStudySuffix": "Caso de estudio",
     "notFound": "Proyecto no encontrado — Manuel Hidalgo",
     "negociosTitle": "Páginas web para negocios y comercios — Manuel Hidalgo",
-    "negociosDescription": "Webs simples y rápidas para comercios: botón de WhatsApp, servicios, horarios y reseñas de Google. Desde USD 120, listas en 72 horas. Mirá ejemplos por rubro."
+    "negociosDescription": "Webs simples y rápidas para comercios: botón de WhatsApp, servicios, horarios y reseñas de Google. Desde USD 90, listas en 72 horas. Mirá ejemplos por rubro."
   },
   "businessTeaser": {
     "eyebrow": "Para comercios",
@@ -222,7 +222,7 @@
     "waPlan": "Hola Manuel! Me interesa el plan {plan} para mi negocio.",
     "facts": [
       { "n": "72 h", "label": "y tu web está online" },
-      { "n": "USD 120", "label": "precio de entrada, pago único" },
+      { "n": "USD 90", "label": "precio de entrada, pago único" },
       { "n": "50/50", "label": "mitad al empezar, mitad al final" }
     ],
     "demosEyebrow": "Ejemplos",
@@ -268,7 +268,7 @@
     "samplePrices": "Precios de ejemplo. En tu web van los tuyos, y los cambiás cuando quieras.",
     "reviewsNote": "En tu web se muestran tus reseñas reales de Google.",
     "sellTitle": "¿Tenés un negocio de {rubro}?",
-    "sellText": "Te armo una web como esta con tu nombre, tus fotos y tus precios. Lista en 72 horas, desde USD 120.",
+    "sellText": "Te armo una web como esta con tu nombre, tus fotos y tus precios. Lista en 72 horas, desde USD 90.",
     "metaTitle": "Ejemplo de página web para {rubro}",
     "metaDescription": "Así quedaría la web de tu negocio de {rubro}: servicios, precios, horarios, reseñas y botón de WhatsApp.",
     "notFound": "Ejemplo no encontrado — Manuel Hidalgo"
