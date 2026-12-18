@@ -48,6 +48,8 @@ export async function generateMetadata({
     description: t("homeDescription"),
     keywords: ["Full Stack Developer", "React", "Next.js", "Node.js", "Manuel Hidalgo"],
     authors: [{ name: "Manuel Hidalgo Castaños" }],
+    // Verificación de Google Search Console (método "Etiqueta HTML").
+    verification: { google: "2sdly0DoQPFtiMisrf7MBjk_gKwxRXcLaIreUkI-PXQ" },
     alternates: alternatesFor("/"),
     openGraph: {
       title: t("homeTitle"),
