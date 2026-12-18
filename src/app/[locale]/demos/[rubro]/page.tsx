@@ -15,6 +15,7 @@ import { DemoAction, DemoToast } from "@/components/DemoAction";
 import { demoExtras } from "@/lib/demoExtras";
 import { demoThemes, type DemoTheme } from "@/lib/demoThemes";
 import { demoLayouts, type SectionKey } from "@/lib/demoLayouts";
+import { getMuestra } from "@/lib/muestras";
 
 // Tipografías de las demos: cada rubro usa la que mejor le queda.
 const serif = Playfair_Display({ subsets: ["latin"], weight: ["600", "700", "800"], style: ["normal", "italic"] });
@@ -60,21 +61,25 @@ export default async function DemoPage({
   searchParams,
 }: {
   params: Promise<Params>;
-  searchParams: Promise<{ n?: string | string[] }>;
+  searchParams: Promise<{ n?: string | string[]; c?: string }>;
 }) {
   const { locale: raw, rubro } = await params;
   setRequestLocale(raw);
   const locale = raw as Locale;
-  const d = getDemo(rubro);
-  if (!d) notFound();
+  const base = getDemo(rubro);
+  if (!base) notFound();
   const t = await getTranslations({ locale, namespace: "demo" });
   // ?n=Nombre del comercio: muestra la demo con el nombre del prospecto.
-  const { n } = await searchParams;
-  const custom = typeof n === "string" ? n.trim().slice(0, 40) : "";
+  // c: muestra armada para un comercio puntual (ver lib/muestras.ts).
+  const { n, c } = await searchParams;
+  const m = c ? getMuestra(c) : undefined;
+  if (c && m?.rubro !== rubro) notFound();
+  const d = m ? { ...base, ...m.demo } : base;
+  const custom = m ? m.demo.name : typeof n === "string" ? n.trim().slice(0, 40) : "";
   const name = custom || d.name;
-  const x = demoExtras[d.slug];
-  const th = demoThemes[d.slug];
-  const lay = demoLayouts[d.slug];
+  const x = { ...demoExtras[d.slug], ...m?.extras };
+  const th = { ...demoThemes[d.slug], ...m?.theme };
+  const lay = { ...demoLayouts[d.slug], ...m?.layout };
   const order = whatsappLink(
     custom ? t("waTextFor", { name: custom }) : t("waText", { rubro: d.label[locale].toLowerCase() })
   );
