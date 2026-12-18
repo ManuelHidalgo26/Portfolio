@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { demos } from "@/lib/negocios";
@@ -16,17 +17,25 @@ export default function DemoGrid({ locale, cta }: { locale: Locale; cta: string 
           style={{ background: "var(--bg-card)", border: "1px solid var(--bg-border)" }}
         >
           {/* Mini preview del sitio */}
-          <div className="relative h-36 p-4 flex flex-col justify-end" style={{ background: d.color, color: "#fff" }}>
-            <div className="absolute top-3 left-4 flex gap-1.5" aria-hidden>
+          <div className="relative h-40 p-4 flex flex-col justify-end overflow-hidden" style={{ background: d.color, color: "#fff" }}>
+            <Image
+              src={`/demos/${d.slug}/0.jpg`}
+              alt=""
+              fill
+              sizes="(min-width:1024px) 25vw, (min-width:640px) 50vw, 100vw"
+              className="object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+            <div className="absolute inset-0" style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.15), rgba(0,0,0,0.8))" }} aria-hidden />
+            <div className="absolute top-3 left-4 flex gap-1.5 z-10" aria-hidden>
               <span className="w-2 h-2 rounded-full bg-white/50" />
               <span className="w-2 h-2 rounded-full bg-white/50" />
               <span className="w-2 h-2 rounded-full bg-white/50" />
             </div>
-            <div className="absolute top-4 right-4 opacity-80">
+            <div className="absolute top-4 right-4 opacity-90 z-10">
               <DemoIcon name={d.icon} size={36} />
             </div>
-            <p className="text-xs font-semibold opacity-90">{d.name}</p>
-            <p className="text-lg font-bold leading-tight">{d.tagline}</p>
+            <p className="relative text-xs font-semibold opacity-90">{d.name}</p>
+            <p className="relative text-lg font-bold leading-tight">{d.tagline}</p>
           </div>
           <div className="p-4 flex flex-col gap-1 flex-1">
             <p className="font-semibold" style={{ color: "var(--text)" }}>

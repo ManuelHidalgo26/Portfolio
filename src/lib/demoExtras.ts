@@ -14,6 +14,7 @@ export type DemoExtra = {
   rating: string;
   reviewCount: number;
   reviews: { name: string; when: string; text: string }[];
+  /** Pies de las fotos 1 a 4 de public/demos/{slug}/ (la 0 es la del encabezado). */
   gallery: string[];
   faqs: { q: string; a: string }[];
 };
@@ -39,7 +40,7 @@ export const demoExtras: Record<string, DemoExtra> = {
       { name: "Lucas P.", when: "hace 1 mes", text: "Muy buena onda, el lugar impecable y el precio justo. Ya voy hace un año." },
       { name: "Diego R.", when: "hace 3 meses", text: "Llevé a mi hijo y quedó encantado. Súper recomendable." },
     ],
-    gallery: ["Fade bajo", "Barba perfilada", "Corte clásico", "El local"],
+    gallery: ["Perfilado con navaja", "Nuestras herramientas", "El local", "Atención personalizada"],
     faqs: [
       { q: "¿Atienden sin turno?", a: "Sí, pero con turno no esperás. Reservá por WhatsApp en un minuto." },
       { q: "¿Cómo se paga?", a: "Efectivo, transferencia, QR y tarjeta de débito o crédito." },
@@ -66,7 +67,7 @@ export const demoExtras: Record<string, DemoExtra> = {
       { name: "Javier T.", when: "hace 1 mes", text: "Cambiaron la combinación del local rápido y prolijo. Muy serios." },
       { name: "Sofía L.", when: "hace 2 meses", text: "Me hicieron la llave del auto en el día. Re recomendables." },
     ],
-    gallery: ["Cerradura multipunto", "Llave codificada", "Apertura sin daños", "Móvil equipado"],
+    gallery: ["Copias de llaves", "Cajas y combinaciones", "Llaves de auto", "Candados y seguridad"],
     faqs: [
       { q: "¿Cuánto tardan en llegar?", a: "Entre 20 y 40 minutos según la zona. Te avisamos al salir." },
       { q: "¿Rompen la puerta para abrir?", a: "No. Usamos técnicas de apertura sin daños en la gran mayoría de los casos." },
@@ -93,7 +94,7 @@ export const demoExtras: Record<string, DemoExtra> = {
       { name: "Andrés B.", when: "hace 3 semanas", text: "Saqué turno por WhatsApp y me recordaron la vacuna. Un lujo." },
       { name: "Romina F.", when: "hace 2 meses", text: "Tuvimos una urgencia un domingo y nos atendieron enseguida." },
     ],
-    gallery: ["Consultorio", "Vacunación", "Peluquería canina", "Pet shop"],
+    gallery: ["Vacunación", "Control clínico", "Atención de gatos", "Consultorio"],
     faqs: [
       { q: "¿Atienden urgencias?", a: "Sí, tenemos guardia. Escribinos o llamanos y te indicamos qué hacer." },
       { q: "¿Venden alimento?", a: "Sí, tenemos pet shop con alimentos balanceados y accesorios." },
@@ -120,7 +121,7 @@ export const demoExtras: Record<string, DemoExtra> = {
       { name: "Camila D.", when: "hace 1 mes", text: "Hice el pack de láser y los resultados son increíbles. Muy profesionales." },
       { name: "Julieta N.", when: "hace 2 meses", text: "Regalé una giftcard a mi mamá y quedó fascinada." },
     ],
-    gallery: ["Uñas esculpidas", "Cabina de láser", "Facial", "Sala de espera"],
+    gallery: ["Manicura", "Más de 100 colores", "Nuestro estudio", "Extensión de pestañas"],
     faqs: [
       { q: "¿El láser duele?", a: "Se siente un leve calor. Usamos equipos con frío para que sea cómodo." },
       { q: "¿Tienen giftcards?", a: "Sí, de cualquier servicio o monto. Te la mandamos por WhatsApp." },
@@ -147,7 +148,7 @@ export const demoExtras: Record<string, DemoExtra> = {
       { name: "Hernán C.", when: "hace 2 meses", text: "Hicimos la fiesta de fin de año de la empresa. Excelente catering y atención." },
       { name: "Natalia O.", when: "hace 4 meses", text: "El parque y la pileta son un sueño para los cumples infantiles." },
     ],
-    gallery: ["Salón principal", "Parque y pileta", "Mesa dulce", "Pista de baile"],
+    gallery: ["Ambientación", "Brindis y celebraciones", "Mesas para banquete", "Decoración floral"],
     faqs: [
       { q: "¿Cómo reservo una fecha?", a: "Consultá disponibilidad por WhatsApp. Se reserva con una seña." },
       { q: "¿Puedo traer mi propio catering?", a: "Sí, con un paquete de solo salón. Consultanos las opciones." },
@@ -174,7 +175,7 @@ export const demoExtras: Record<string, DemoExtra> = {
       { name: "Florencia E.", when: "hace 1 mes", text: "Hicieron el service y me mandaron fotos del trabajo por WhatsApp." },
       { name: "Pablo Z.", when: "hace 3 meses", text: "Presupuesto claro y el auto listo cuando dijeron." },
     ],
-    gallery: ["Box de trabajo", "Escáner", "Frenos", "Tren delantero"],
+    gallery: ["Mecánica general", "Neumáticos y frenos", "Reparaciones de motor", "Cambio de aceite"],
     faqs: [
       { q: "¿El presupuesto tiene costo?", a: "No, el presupuesto es sin cargo." },
       { q: "¿Trabajan con todas las marcas?", a: "Sí, autos nacionales e importados, nafta y diésel." },
@@ -201,7 +202,7 @@ export const demoExtras: Record<string, DemoExtra> = {
       { name: "Sebastián Q.", when: "hace 3 semanas", text: "Me cotizaron por WhatsApp en 5 minutos y el precio fue el acordado." },
       { name: "Lorena H.", when: "hace 2 meses", text: "Me llevaron la mudanza a Córdoba sin problemas. Súper recomendables." },
     ],
-    gallery: ["Camión cerrado", "Embalaje", "Equipo de peones", "Mudanza en curso"],
+    gallery: ["Nuestro camión", "Embalaje cuidado", "Cajas y materiales", "Carga y descarga"],
     faqs: [
       { q: "¿Cómo me cotizan?", a: "Mandanos por WhatsApp qué llevás, desde dónde y hasta dónde, y te cotizamos al toque." },
       { q: "¿Desarman muebles?", a: "Sí, desarmamos y armamos camas, placares y mesas." },
@@ -228,7 +229,7 @@ export const demoExtras: Record<string, DemoExtra> = {
       { name: "Silvia P.", when: "hace 1 mes", text: "Me atendieron por la obra social sin vueltas y con turnos que me quedan cómodos." },
       { name: "Tomás J.", when: "hace 2 meses", text: "Excelente rehabilitación deportiva, muy atentos a cada detalle." },
     ],
-    gallery: ["Gimnasio de rehabilitación", "Box de atención", "Electroterapia", "Recepción"],
+    gallery: ["Terapia de hombro", "Ejercicios guiados", "Terapia manual", "Rehabilitación"],
     faqs: [
       { q: "¿Qué obras sociales atienden?", a: "OSDE, Swiss Medical, Galeno, IOSFA y más. Consultanos la tuya." },
       { q: "¿Necesito orden médica?", a: "Para obra social sí. Como particular podés venir sin orden." },
