@@ -25,7 +25,7 @@ import {
 } from "@/lib/pricing";
 import { type Locale } from "@/lib/projects";
 
-export default function Quoter() {
+export default function Quoter({ rate }: { rate: number }) {
   const t = useTranslations("quoter");
   const locale = useLocale() as Locale;
 
@@ -82,16 +82,16 @@ export default function Quoter() {
   const chosenAddOns = addOns.filter((a) => selected[a.id]);
 
   const { oneTime, monthly } = useMemo(() => {
-    const basePrice = priceValue(base.price, region, currency);
+    const basePrice = priceValue(base.price, region, currency, rate);
     const addOnsPrice = chosenAddOns.reduce(
-      (sum, a) => sum + priceValue(a.price, region, currency) * selected[a.id],
+      (sum, a) => sum + priceValue(a.price, region, currency, rate) * selected[a.id],
       0
     );
     return {
       oneTime: basePrice + addOnsPrice,
-      monthly: priceValue(maintenance.price, region, currency),
+      monthly: priceValue(maintenance.price, region, currency, rate),
     };
-  }, [base, chosenAddOns, selected, maintenance, region, currency]);
+  }, [base, chosenAddOns, selected, maintenance, region, currency, rate]);
 
   // El mensaje que se le envía a Manuel va SIEMPRE en español (lo lee él).
   const summaryText = useMemo(() => {
@@ -103,14 +103,14 @@ export default function Quoter() {
     lines.push("¡Hola Manuel! Armé un presupuesto en tu cotizador:");
     lines.push("");
     lines.push(
-      `• Tipo de sitio: ${baseEs.label} — ${formatMoney(priceValue(baseEs.price, region, currency), currency)}`
+      `• Tipo de sitio: ${baseEs.label} — ${formatMoney(priceValue(baseEs.price, region, currency, rate), currency)}`
     );
     if (chosenAddOns.length) {
       lines.push("• Agregados:");
       chosenAddOns.forEach((a) => {
         const aEs = addOnsEs.find((x) => x.id === a.id)!;
         const qty = selected[a.id];
-        const unit = priceValue(aEs.price, region, currency);
+        const unit = priceValue(aEs.price, region, currency, rate);
         const label = aEs.quantifiable && qty > 1 ? `${aEs.label} (×${qty})` : aEs.label;
         lines.push(`   - ${label} — ${formatMoney(unit * qty, currency)}`);
       });
@@ -121,6 +121,7 @@ export default function Quoter() {
     lines.push("");
     lines.push(`TOTAL (pago único): ${formatMoney(oneTime, currency)}`);
     if (monthly > 0) lines.push(`+ ${formatMoney(monthly, currency)}/mes de mantenimiento`);
+    if (currency === "ARS") lines.push(`Dólar usado: ${formatMoney(rate, "ARS")}`);
     lines.push("");
     lines.push(`Región elegida: ${region === "local" ? "Argentina" : "Exterior"}`);
     if (geo) {
@@ -128,7 +129,7 @@ export default function Quoter() {
       if (mismatch) lines.push("⚠️ La región elegida NO coincide con el país detectado");
     }
     return lines.join("\n");
-  }, [baseId, chosenAddOns, selected, maintenanceId, monthly, oneTime, region, currency, geo, mismatch]);
+  }, [baseId, chosenAddOns, selected, maintenanceId, monthly, oneTime, region, currency, rate, geo, mismatch]);
 
   const whatsappHref = `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(summaryText)}`;
   const formHref = `/contact?asunto=${encodeURIComponent("Presupuesto desde el cotizador")}&mensaje=${encodeURIComponent(summaryText)}`;
@@ -190,7 +191,7 @@ export default function Quoter() {
                       {b.label}
                     </span>
                     <span className="text-sm font-mono shrink-0" style={{ color: "var(--accent)" }}>
-                      {formatMoney(priceValue(b.price, region, currency), currency)}
+                      {formatMoney(priceValue(b.price, region, currency, rate), currency)}
                     </span>
                   </div>
                   <p className="text-xs leading-relaxed" style={{ color: "var(--text-muted)" }}>
@@ -239,7 +240,7 @@ export default function Quoter() {
                         </span>
                         <span className="text-sm font-mono shrink-0" style={{ color: active ? "var(--accent)" : "var(--text-muted)" }}>
                           {a.quantifiable ? "+ " : ""}
-                          {formatMoney(priceValue(a.price, region, currency), currency)}
+                          {formatMoney(priceValue(a.price, region, currency, rate), currency)}
                           {a.quantifiable ? t("perUnit") : ""}
                         </span>
                       </div>
@@ -275,7 +276,7 @@ export default function Quoter() {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             {maintenancePlans.map((m) => {
               const active = m.id === maintenanceId;
-              const price = priceValue(m.price, region, currency);
+              const price = priceValue(m.price, region, currency, rate);
               return (
                 <button
                   key={m.id}
@@ -318,7 +319,7 @@ export default function Quoter() {
           <div className="flex flex-col gap-3 mb-5">
             <SummaryLine
               label={base.label}
-              value={formatMoney(priceValue(base.price, region, currency), currency)}
+              value={formatMoney(priceValue(base.price, region, currency, rate), currency)}
             />
             {chosenAddOns.map((a) => {
               const qty = selected[a.id];
@@ -326,7 +327,7 @@ export default function Quoter() {
                 <SummaryLine
                   key={a.id}
                   label={a.quantifiable && qty > 1 ? `${a.label} ×${qty}` : a.label}
-                  value={formatMoney(priceValue(a.price, region, currency) * qty, currency)}
+                  value={formatMoney(priceValue(a.price, region, currency, rate) * qty, currency)}
                   muted
                 />
               );

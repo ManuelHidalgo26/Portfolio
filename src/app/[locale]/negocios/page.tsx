@@ -4,7 +4,7 @@ import { ArrowRight, Check, MessageCircle } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { alternatesFor } from "@/i18n/metadata";
 import { faqs, plans, steps, whatsappLink } from "@/lib/negocios";
-import { config } from "@/lib/pricing";
+import { getUsdRate } from "@/lib/exchangeRate";
 import type { Locale } from "@/lib/projects";
 import DemoGrid from "@/components/DemoGrid";
 
@@ -33,7 +33,8 @@ export default async function NegociosPage({
   setRequestLocale(raw);
   const locale = raw as Locale;
   const t = await getTranslations({ locale, namespace: "negocios" });
-  const ars = (usd: number) => Math.round(usd * config.exchangeRate).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+  const { rate } = await getUsdRate();
+  const ars = (usd: number) => Math.round(usd * rate).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
 
   return (
     <main className="min-h-screen pt-32 pb-24 px-6">

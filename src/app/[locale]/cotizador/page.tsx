@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import Quoter from "@/components/Quoter";
 import { alternatesFor } from "@/i18n/metadata";
+import { getUsdRate } from "@/lib/exchangeRate";
 
 export async function generateMetadata({
   params,
@@ -25,6 +26,7 @@ export default async function CotizadorPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "cotizadorPage" });
+  const { rate } = await getUsdRate();
 
   return (
     <main className="min-h-screen pt-32 pb-24 px-6">
@@ -42,7 +44,7 @@ export default async function CotizadorPage({
           </p>
         </div>
 
-        <Quoter />
+        <Quoter rate={rate} />
       </div>
     </main>
   );

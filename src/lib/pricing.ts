@@ -48,8 +48,11 @@ export type LocalizedMaintenancePlan = { id: string; label: string; description:
 export const config = {
   // Número de WhatsApp en formato internacional, sin "+" ni espacios.
   whatsappNumber: "5493513421977",
-  // Cuántos pesos vale 1 USD (editá según el dólar del momento).
-  exchangeRate: 1200,
+  // El dólar se actualiza solo desde dolarapi.com (ver src/lib/exchangeRate.ts).
+  // Cotización que se usa: "bolsa" (MEP), "blue" u "oficial".
+  rateSource: "bolsa" as "bolsa" | "blue" | "oficial",
+  // Respaldo: pesos por 1 USD si la cotización automática no responde.
+  exchangeRate: 1700,
 };
 
 export const baseTypes: BaseType[] = [
@@ -281,9 +284,14 @@ export function getMaintenancePlans(locale: Locale): LocalizedMaintenancePlan[] 
   }));
 }
 
-export function priceValue(money: Money, region: Region, currency: Currency): number {
+export function priceValue(
+  money: Money,
+  region: Region,
+  currency: Currency,
+  rate: number = config.exchangeRate
+): number {
   const usd = money[region];
-  return currency === "ARS" ? usd * config.exchangeRate : usd;
+  return currency === "ARS" ? usd * rate : usd;
 }
 
 export function formatMoney(amount: number, currency: Currency): string {
