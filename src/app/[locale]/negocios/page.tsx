@@ -19,6 +19,16 @@ export async function generateMetadata({
     title: t("negociosTitle"),
     description: t("negociosDescription"),
     alternates: alternatesFor("/negocios"),
+    keywords:
+      locale === "es"
+        ? ["página web para negocios", "página web para comercios", "diseño web Argentina", "web con WhatsApp", "página web barata", "página web para pymes"]
+        : ["website for small business", "local business website", "web design Argentina", "WhatsApp website"],
+    openGraph: {
+      title: t("negociosTitle"),
+      description: t("negociosDescription"),
+      type: "website",
+      locale: locale === "es" ? "es_AR" : "en_US",
+    },
   };
 }
 
@@ -38,6 +48,21 @@ export default async function NegociosPage({
 
   return (
     <main className="min-h-screen pt-32 pb-24 px-6">
+      {/* Preguntas frecuentes en formato que Google puede mostrar en los resultados */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: faqs.map((f) => ({
+              "@type": "Question",
+              name: f.q[locale],
+              acceptedAnswer: { "@type": "Answer", text: f.a[locale] },
+            })),
+          }).replace(/</g, "\\u003c"),
+        }}
+      />
       <div className="max-w-6xl mx-auto">
         {/* Hero */}
         <section className="grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] gap-10 items-center mb-24">

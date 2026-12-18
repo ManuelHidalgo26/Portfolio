@@ -31,14 +31,26 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
  * Sitio de ejemplo para un rubro. Se ve como la web real de un comercio,
  * con una barra superior que aclara que es una demo y lleva al pedido.
  */
-export default async function DemoPage({ params }: { params: Promise<Params> }) {
+export default async function DemoPage({
+  params,
+  searchParams,
+}: {
+  params: Promise<Params>;
+  searchParams: Promise<{ n?: string | string[] }>;
+}) {
   const { locale: raw, rubro } = await params;
   setRequestLocale(raw);
   const locale = raw as Locale;
   const d = getDemo(rubro);
   if (!d) notFound();
   const t = await getTranslations({ locale, namespace: "demo" });
-  const order = whatsappLink(t("waText", { rubro: d.label[locale].toLowerCase() }));
+  // ?n=Nombre del comercio: muestra la demo con el nombre del prospecto.
+  const { n } = await searchParams;
+  const custom = typeof n === "string" ? n.trim().slice(0, 40) : "";
+  const name = custom || d.name;
+  const order = whatsappLink(
+    custom ? t("waTextFor", { name: custom }) : t("waText", { rubro: d.label[locale].toLowerCase() })
+  );
 
   return (
     <main style={{ background: "#fafafa", color: "#111" }}>
@@ -51,7 +63,7 @@ export default async function DemoPage({ params }: { params: Promise<Params> }) 
             <ArrowLeft size={14} />
             {t("back")}
           </Link>
-          <span>{t("banner", { rubro: d.label[locale].toLowerCase() })}</span>
+          <span>{custom ? t("bannerFor", { name: custom }) : t("banner", { rubro: d.label[locale].toLowerCase() })}</span>
           <a href={order} target="_blank" rel="noopener noreferrer" className="font-semibold px-3 py-1.5 rounded-lg" style={{ background: "#22c55e", color: "#fff" }}>
             {t("orderShort")}
           </a>
@@ -63,7 +75,7 @@ export default async function DemoPage({ params }: { params: Promise<Params> }) 
         <div className="max-w-6xl mx-auto h-16 flex items-center justify-between">
           <span className="flex items-center gap-2 font-extrabold text-lg" style={{ color: d.color }}>
             <DemoIcon name={d.icon} size={22} />
-            <span style={{ color: "#111" }}>{d.name}</span>
+            <span style={{ color: "#111" }}>{name}</span>
           </span>
           <nav className="hidden sm:flex gap-6 text-sm font-medium text-neutral-600">
             <a href="#servicios">Servicios</a>

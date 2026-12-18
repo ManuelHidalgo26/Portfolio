@@ -11,6 +11,7 @@ import "../globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import WhatsAppTracker from "@/components/WhatsAppTracker";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -74,6 +75,7 @@ export default async function LocaleLayout({ children, params }: Props) {
           {children}
           <Footer />
           <WhatsAppButton />
+          <WhatsAppTracker />
         </NextIntlClientProvider>
         <Analytics />
         <GoogleAnalytics gaId="G-MXZ4T4SS90" />

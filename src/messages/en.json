@@ -251,6 +251,8 @@
     "finalText": "Message me on WhatsApp, tell me what your business does and I'll show you how it would look the same day."
   },
   "demo": {
+    "bannerFor": "This is how the website for {name} could look. Texts and prices are samples.",
+    "waTextFor": "Hi Manuel! I saw the sample website for {name} and I am interested. What are the next steps?",
     "back": "Back to examples",
     "banner": "Example website for a {rubro}. Sample data only.",
     "orderShort": "I want one like this",

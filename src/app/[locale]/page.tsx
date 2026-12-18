@@ -17,8 +17,8 @@ export default async function Home({
   return (
     <main>
       <Hero />
-      <Projects />
       <BusinessTeaser locale={locale as Locale} />
+      <Projects />
       <Skills />
       <AboutCTA />
     </main>
