@@ -1,14 +1,8 @@
 // ─────────────────────────────────────────────────────────────
 //  ESTILO PROPIO DE CADA DEMO
-//  Cada rubro tiene sus colores, tipografía, forma del encabezado
-//  y una sección especial, para que ninguna demo se parezca a otra.
+//  Cada rubro tiene sus colores, tipografía y una sección
+//  especial. La estructura de cada página está en demoLayouts.ts.
 // ─────────────────────────────────────────────────────────────
-
-export type HeroKind =
-  | "image-full" // foto a pantalla completa con el texto encima
-  | "image-split" // texto a un lado y foto enmarcada al otro
-  | "emergency" // urgencia: fondo negro, número grande y botón de llamar
-  | "quote"; // cotizador rápido al lado del texto
 
 export type SpecialKind =
   | "team" // personas con foto y botón de reservar con cada una
@@ -35,9 +29,6 @@ export type DemoTheme = {
   /** Títulos en mayúsculas. */
   upper?: boolean;
   radius: "none" | "md" | "xl";
-  hero: HeroKind;
-  /** Foto del encabezado con forma de arco (estética). */
-  arch?: boolean;
   /** Texto centrado en el encabezado (eventos). */
   center?: boolean;
   eyebrow: string;
@@ -82,7 +73,6 @@ export const demoThemes: Record<string, DemoTheme> = {
     font: "condensed",
     upper: true,
     radius: "none",
-    hero: "image-full",
     eyebrow: "Barbería · Desde 2017",
     phone: "351 555-0182",
     special: {
@@ -109,7 +99,6 @@ export const demoThemes: Record<string, DemoTheme> = {
     font: "sans",
     upper: true,
     radius: "md",
-    hero: "emergency",
     eyebrow: "Urgencias 24 h · 365 días",
     phone: "341 555-0124",
     urgent: { title: ["¿Te quedaste", "afuera?"], status: "Móvil disponible ahora", wa: "Necesito un cerrajero urgente" },
@@ -135,7 +124,6 @@ export const demoThemes: Record<string, DemoTheme> = {
     onAccent: "#fff",
     font: "rounded",
     radius: "xl",
-    hero: "image-split",
     eyebrow: "Clínica veterinaria de barrio",
     phone: "223 555-0167",
     special: {
@@ -160,8 +148,6 @@ export const demoThemes: Record<string, DemoTheme> = {
     onAccent: "#fff",
     font: "serif",
     radius: "xl",
-    hero: "image-split",
-    arch: true,
     eyebrow: "Estudio de belleza",
     phone: "261 555-0139",
     special: {
@@ -185,7 +171,6 @@ export const demoThemes: Record<string, DemoTheme> = {
     onAccent: "#1a1325",
     font: "serif",
     radius: "md",
-    hero: "image-full",
     center: true,
     eyebrow: "Salón de fiestas y eventos",
     phone: "221 555-0150",
@@ -211,7 +196,6 @@ export const demoThemes: Record<string, DemoTheme> = {
     font: "condensed",
     upper: true,
     radius: "none",
-    hero: "image-split",
     eyebrow: "Taller mecánico integral",
     phone: "351 555-0175",
     special: {
@@ -236,7 +220,6 @@ export const demoThemes: Record<string, DemoTheme> = {
     onAccent: "#fff",
     font: "sans",
     radius: "md",
-    hero: "quote",
     eyebrow: "Fletes y mudanzas",
     phone: "11 5555-0193",
     quote: {
@@ -274,7 +257,6 @@ export const demoThemes: Record<string, DemoTheme> = {
     onAccent: "#fff",
     font: "sans",
     radius: "md",
-    hero: "image-split",
     eyebrow: "Kinesiología y rehabilitación",
     phone: "299 555-0111",
     special: {
@@ -303,7 +285,6 @@ export const demoThemes: Record<string, DemoTheme> = {
     onAccent: "#fff",
     font: "sans",
     radius: "xl",
-    hero: "image-split",
     eyebrow: "Clínica odontológica",
     phone: "261 555-0148",
     special: {
@@ -329,7 +310,6 @@ export const demoThemes: Record<string, DemoTheme> = {
     font: "condensed",
     upper: true,
     radius: "md",
-    hero: "image-full",
     eyebrow: "Gimnasio · Funcional · Clases",
     phone: "11 5555-0162",
     special: {
@@ -356,7 +336,6 @@ export const demoThemes: Record<string, DemoTheme> = {
     onAccent: "#fff",
     font: "serif",
     radius: "md",
-    hero: "image-split",
     eyebrow: "Peluquería y color",
     phone: "221 555-0157",
     special: {
@@ -382,7 +361,6 @@ export const demoThemes: Record<string, DemoTheme> = {
     font: "sans",
     upper: true,
     radius: "md",
-    hero: "quote",
     eyebrow: "Lavadero y detailing",
     phone: "299 555-0186",
     quote: {
@@ -418,7 +396,6 @@ export const demoThemes: Record<string, DemoTheme> = {
     onAccent: "#fff",
     font: "rounded",
     radius: "xl",
-    hero: "image-split",
     eyebrow: "Pastelería artesanal",
     phone: "342 555-0133",
     special: {
@@ -444,7 +421,6 @@ export const demoThemes: Record<string, DemoTheme> = {
     font: "condensed",
     upper: true,
     radius: "md",
-    hero: "emergency",
     eyebrow: "Auxilio 24 h",
     phone: "291 555-0121",
     urgent: { title: ["¿Pinchaste una", "goma?"], status: "Auxilio disponible ahora", wa: "Pinché una goma, necesito auxilio" },
@@ -470,7 +446,6 @@ export const demoThemes: Record<string, DemoTheme> = {
     onAccent: "#fff",
     font: "sans",
     radius: "md",
-    hero: "image-split",
     eyebrow: "Óptica y contactología",
     phone: "343 555-0119",
     special: {
@@ -499,7 +474,6 @@ export const demoThemes: Record<string, DemoTheme> = {
     onAccent: "#fff",
     font: "serif",
     radius: "none",
-    hero: "image-full",
     eyebrow: "Estudio de tatuajes",
     phone: "264 555-0144",
     special: {
@@ -524,8 +498,6 @@ export const demoThemes: Record<string, DemoTheme> = {
     onAccent: "#fff",
     font: "serif",
     radius: "xl",
-    hero: "image-split",
-    arch: true,
     eyebrow: "Vivero y paisajismo",
     phone: "379 555-0128",
     special: {
